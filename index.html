@@ -1,0 +1,636 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Satyam Singh — Full Stack Developer</title>
+    <meta name="description" content="Full-stack developer portfolio — React, Node.js, MongoDB, WebRTC. Projects, achievements, and contact.">
+
+    <!-- swiper css -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css" />
+
+    <!-- box icons -->
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+
+    <!-- custom css -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <script src="email.js"></script>
+
+
+    <!-- // email js -->
+    <script type="text/javascript"
+        src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js">
+</script>
+<script type="text/javascript">
+   (function(){
+      emailjs.init({
+        publicKey: "fm1KVVNi-7xPl540s",
+      });
+   })();
+</script>
+</head>
+
+<body>
+
+    <!-- header design -->
+    <header class="header">
+        <div class="container">
+            <a href="#home" class="logo"><i class='bx bxs-user-circle logo-icon' aria-hidden="true"></i><span>Satyam</span></a>
+            <nav class="navbar" aria-label="Primary">
+                <a href="#home" class="active">Home</a>
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#services">Services</a>
+                <a href="#portfolio">Work</a>
+                <a href="#achievement">Achievements</a>
+                <a href="#certificate">Certificates</a>
+                <a href="#education">Education</a>
+                <a href="#contact">Contact</a>
+            </nav>
+            <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Toggle dark mode">
+                <i class='bx bx-moon theme-toggle__icon theme-toggle__icon--dark' aria-hidden="true"></i>
+                <i class='bx bx-sun theme-toggle__icon theme-toggle__icon--light' aria-hidden="true"></i>
+            </button>
+            <div class="bx bx-menu" id="menu-icon"></div>
+        </div>
+    </header>
+
+    <!-- home section design -->
+    <section class="home" id="home">
+        <div class="hero-bg" aria-hidden="true"></div>
+        <div class="container home-content">
+            <div class="home-left">
+                <p class="hero-eyebrow"><span class="hero-eyebrow__dot"></span> Available for internships &amp; full-time roles</p>
+                <h1 class="name-animate" aria-label="Satyam Singh"><span class="name-type-text"></span><span class="name-type-cursor" aria-hidden="true"></span></h1>
+                <p class="hero-sub">Full-stack developer crafting fast, accessible interfaces and reliable APIs—focused on clarity, performance, and shipped outcomes.</p>
+                <p class="home-subtitle">I build as a <span class="type-text"></span></p>
+                <ul class="hero-stats" aria-label="Quick facts">
+                    <li><strong>8+</strong><span>Projects shipped</span></li>
+                    <li><strong>7.62</strong><span>CGPA · CSE</span></li>
+                    <li><strong>70+</strong><span>DSA problems</span></li>
+                </ul>
+                <div class="home-buttons">
+                    <a href="#portfolio" class="btn btn--primary">View work</a>
+                    <a href="#contact" class="btn btn--ghost">Let’s talk</a>
+                    <a href="mailto:satyamk.singh191@gmail.com?subject=Hiring%20Inquiry%20-%20Satyam%20Singh&amp;body=Hi%20Satyam%2C%0A%0A" class="btn btn--hire" rel="noopener">Hire me</a>
+                    <a href="https://drive.google.com/file/d/1o7KryajWSPXYdVGKlmNSZzTcpDuWWRfA/view?usp=sharing" class="btn btn--cv" download target="_blank" rel="noopener">Résumé PDF</a>
+                </div>
+                <p class="hire-email-line">
+                    <i class='bx bx-envelope' aria-hidden="true"></i>
+                    <a href="mailto:satyamk.singh191@gmail.com">satyamk.singh191@gmail.com</a>
+                    <span class="hire-email-sep">·</span>
+                    <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=satyamk.singh191@gmail.com&amp;su=Hiring%20Inquiry" target="_blank" rel="noopener" class="hire-gmail-link">Open in Gmail</a>
+                </p>
+                <div class="social-row">
+                    <a href="https://github.com/satyam-SE19"><i class='bx bxl-github'></i></a>
+                    <a href="https://www.linkedin.com/in/satyam-singh-346bbb22b/"><i class='bx bxl-linkedin'></i></a>
+                    <a href="https://leetcode.com/u/user3813bm/" target="_blank" rel="noopener"><i class='bx bx-code-alt'></i></a>
+                </div>
+            </div>
+            <div class="home-right">
+                <div class="hero-photo-frame">
+                    <div class="hero-photo-glow" aria-hidden="true"></div>
+                    <img src="images/CV photo.jpeg.jpg" alt="Satyam Singh — developer portrait">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- about section design -->
+    <section class="about section-block" id="about">
+        <div class="container about-grid">
+            <div class="about-img">
+                <img src="images/pff2.png" alt="Satyam working at a laptop">
+            </div>
+            <div class="about-content">
+                <p class="section-eyebrow">Profile</p>
+                <h2 class="heading">About <span>me</span></h2>
+                <h3>
+                    Hi there! I'm Satyam, a passionate software and full-stack developer building polished user experiences.
+                </h3>
+                <p>
+                    I design and ship modern, responsive web apps using clean HTML/CSS, JavaScript, React, Node.js, and databases. I enjoy owning a feature from UI to persistence—sketching components, wiring REST APIs, and modeling data so the whole stack stays consistent and maintainable.
+                </p>
+                <p>
+                    Problem-solving is at the core of how I work: I break requirements into smaller tasks, reproduce bugs methodically, and use tools like Git, browser devtools, and Postman to verify behavior before shipping. I also strengthen my logic through data structures and algorithms practice so I can choose efficient approaches when performance or scale matters.
+                </p>
+                <p>
+                    Whether I'm integrating authentication, handling API errors gracefully, or refining layout for accessibility, I aim for code that teammates can read and extend—because good software is built one clear decision at a time.
+                </p>
+                <a href="#portfolio" class="btn btn--primary btn--sm">See selected work</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- skills section design -->
+    <section class="skills section-block section-block--surface" id="skills">
+        <div class="container">
+            <p class="section-eyebrow section-eyebrow--center">Stack</p>
+            <h2 class="heading">Full-stack <span>skills</span></h2>
+            <p class="skills-lead">Technologies I use across the stack—each bar reflects hands-on practice and project work.</p>
+            <div class="skill-categories">
+                <div class="skill-category">
+                    <h3><i class='bx bxs-layer' aria-hidden="true"></i> Languages</h3>
+                    <div class="skill-card" data-skill="95">
+                        <div class="skill-head"><span class="skill-name">HTML / CSS / JavaScript</span><span class="skill-percent">95%</span></div>
+                        <div class="skill-bar"><div class="skill-progress"></div></div>
+                    </div>
+                    <div class="skill-card" data-skill="76">
+                        <div class="skill-head"><span class="skill-name">Java</span><span class="skill-percent">76%</span></div>
+                        <div class="skill-bar"><div class="skill-progress"></div></div>
+                    </div>
+                    <div class="skill-card" data-skill="70">
+                        <div class="skill-head"><span class="skill-name">Python</span><span class="skill-percent">70%</span></div>
+                        <div class="skill-bar"><div class="skill-progress"></div></div>
+                    </div>
+                    <div class="skill-card" data-skill="97">
+                        <div class="skill-head"><span class="skill-name">C++</span><span class="skill-percent">97%</span></div>
+                        <div class="skill-bar"><div class="skill-progress"></div></div>
+                    </div>
+                    <div class="skill-card" data-skill="92">
+                        <div class="skill-head"><span class="skill-name">DSA</span><span class="skill-percent">92%</span></div>
+                        <div class="skill-bar"><div class="skill-progress"></div></div>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3><i class='bx bxs-cube' aria-hidden="true"></i> Frameworks &amp; backend</h3>
+                    <div class="skill-card" data-skill="88">
+                        <div class="skill-head"><span class="skill-name">React</span><span class="skill-percent">88%</span></div>
+                        <div class="skill-bar"><div class="skill-progress"></div></div>
+                    </div>
+                    <div class="skill-card" data-skill="85">
+                        <div class="skill-head"><span class="skill-name">Node.js / Express</span><span class="skill-percent">85%</span></div>
+                        <div class="skill-bar"><div class="skill-progress"></div></div>
+                    </div>
+                    <div class="skill-card" data-skill="80">
+                        <div class="skill-head"><span class="skill-name">MongoDB</span><span class="skill-percent">80%</span></div>
+                        <div class="skill-bar"><div class="skill-progress"></div></div>
+                    </div>
+                    <div class="skill-card" data-skill="82">
+                        <div class="skill-head"><span class="skill-name">Git</span><span class="skill-percent">82%</span></div>
+                        <div class="skill-bar"><div class="skill-progress"></div></div>
+                    </div>
+                    <div class="skill-card" data-skill="78">
+                        <div class="skill-head"><span class="skill-name">AWS</span><span class="skill-percent">78%</span></div>
+                        <div class="skill-bar"><div class="skill-progress"></div></div>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3><i class='bx bxs-wrench' aria-hidden="true"></i> Dev tools &amp; design</h3>
+                    <div class="skill-card" data-skill="94">
+                        <div class="skill-head"><span class="skill-name">VS Code</span><span class="skill-percent">94%</span></div>
+                        <div class="skill-bar"><div class="skill-progress"></div></div>
+                    </div>
+                    <div class="skill-card" data-skill="82">
+                        <div class="skill-head"><span class="skill-name">Bootstrap</span><span class="skill-percent">82%</span></div>
+                        <div class="skill-bar"><div class="skill-progress"></div></div>
+                    </div>
+                    <div class="skill-card" data-skill="75">
+                        <div class="skill-head"><span class="skill-name">Figma</span><span class="skill-percent">75%</span></div>
+                        <div class="skill-bar"><div class="skill-progress"></div></div>
+                    </div>
+                    <div class="skill-card" data-skill="78">
+                        <div class="skill-head"><span class="skill-name">Postman</span><span class="skill-percent">78%</span></div>
+                        <div class="skill-bar"><div class="skill-progress"></div></div>
+                    </div>
+                    <div class="skill-card" data-skill="65">
+                        <div class="skill-head"><span class="skill-name">Docker</span><span class="skill-percent">65%</span></div>
+                        <div class="skill-bar"><div class="skill-progress"></div></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- services section design -->
+    <section class="services section-block" id="services">
+        <div class="container">
+        <p class="section-eyebrow section-eyebrow--center">What I deliver</p>
+        <h2 class="heading">Services &amp; <span>focus</span></h2>
+
+        <div class="services-container">
+            <div class="services-box">
+                <i class='bx bx-code-alt'></i>
+                <h3>Web Development</h3>
+                <p>I offer professional web development services to create beautiful and functional 
+                    websites tailored to your needs. With expertise in HTML, CSS, JavaScript,
+                     Node.js, Express.js, MongoDB, and WordPress, I ensure your online presence is 
+                     both impactful and efficient.</p>
+                <span class="services-box__link">Web apps · APIs · integrations</span>
+            </div>
+            <div class="services-box">
+                <i class='bx bxs-paint'></i>
+                <h3>Graphic Design</h3>
+                <p>I provide creative graphic design services to bring your vision to life. 
+                    With a keen eye for aesthetics and a passion for design, I create visually stunning and impactful 
+                    graphics that enhance your brand and communicate your message effectively.</p>
+                <span class="services-box__link">UI systems · brand-ready visuals</span>
+            </div>
+            <div class="services-box">
+                <i class='bx bx-bar-chart-alt'></i>
+                <h3>ZenFlow</h3>
+                <p>At Zenflow Consultancy, we provide innovative web design solutions to 
+                    help your business grow. Our bespoke websites not only look great but 
+                    also drive results.
+                     Partner with us to elevate your online presence and achieve your business goals.</p>
+                <span class="services-box__link">Consulting-style delivery</span>
+            </div>
+        </div>
+        </div>
+    </section>
+
+    <!-- portfolio section design -->
+    <section class="portfolio section-block section-block--surface" id="portfolio">
+        <div class="container">
+            <p class="section-eyebrow section-eyebrow--center">Selected builds</p>
+            <h2 class="heading">Featured <span>projects</span></h2>
+            <div class="portfolio-container">
+                <div class="portfolio-box">
+                    <img src="images/proj11.png" alt="Techy Software">
+                    <div class="portfolio-layer">
+                        <h4>Techy Software</h4>
+                        <p>Internship project for a tech company. Built with HTML/CSS/JS and debugging tools.</p>
+                        <p>Features a clean layout, interactive sections, and integration with external APIs for a production-style demo you can explore end to end.</p>
+                        <p class="tech-stack"><strong>Tech Stack:</strong> HTML, CSS, JavaScript, API</p>
+                        <div class="project-buttons">
+                            <a href="https://satyam-se19.github.io/AI-Based-Project/" class="project-btn">Live Demo</a>
+                            <a href="https://github.com/Satyam-SE19/AI-Based-Project.git" class="project-btn">Source Code</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-box">
+                    <img src="images/portfolio2.jpg" alt="Study Platform">
+                    <div class="portfolio-layer">
+                        <h4>Study Platform</h4>
+                        <p>Responsive education portal with modules, quizzes, and progress tracking styles.</p>
+                        <p>Designed for readability on phones and desktops, with structured content blocks that make learning paths easy to scan and navigate.</p>
+                        <p class="tech-stack"><strong>Tech Stack:</strong> HTML, CSS, JavaScript</p>
+                        <div class="project-buttons">
+                            <a href="https://satyam-se19.github.io/FRONT-END/" class="project-btn">Live Demo</a>
+                            <a href="https://github.com/Satyam-SE19/FRONT-END.git" class="project-btn">Source Code</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-box">
+                    <img src="images/go green.jpg" alt="Go Green">
+                    <div class="portfolio-layer">
+                        <h4>Go Green</h4>
+                        <p>Environmental app for carbon tracking and logging illegal deforestation alerts.</p>
+                        <p>Helps visualize sustainability data and raise awareness through a simple UI that connects users to real-world environmental concerns.</p><br><br>
+                        <p class="tech-stack"><strong>Tech Stack:</strong> HTML, CSS, JavaScript, API</p>
+                        <div class="project-buttons">
+                            <a href=" https://satyam-se19.github.io/Go-Green-Enviroment/" class="project-btn">Live Demo</a>
+                            <a href="https://github.com/Satyam-SE19/Go-Green-Enviroment.git" class="project-btn">Source Code</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-box">
+                    <img src="images/password-generator.webp" alt="Password Generator">
+                    <div class="portfolio-layer">
+                        <h4>Password Generator</h4>
+                        <p>Secure password generator with customizable options and strong encryption.</p>
+                        <p>Lets you tune length and character sets, then copy a random strong password instantly—ideal for daily security hygiene without extra tools.</p>
+                        <p class="tech-stack"><strong>Tech Stack:</strong> HTML, CSS, JavaScript</p>
+                        <div class="project-buttons">
+                            <a href=" https://satyam-se19.github.io/Pasword_Generator/
+" class="project-btn">Live Demo</a>
+                            <a href="https://github.com/Satyam-SE19/Password_Generator" class="project-btn">Source Code</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-box">
+                    <img src="images/prediction.jpg" alt="Image Prediction">
+                    <div class="portfolio-layer">
+                        <h4>Image Prediction</h4>
+                        <p>Image-based animal type classification for cattle and buffaloes using deep learning on real-world farm imagery.</p>
+                        <p>Trained and evaluated with TensorFlow and OpenCV preprocessing to improve robustness across lighting and angles.</p><br>
+                        <p class="tech-stack"><strong>Tech Stack:</strong> React, Node.js, Express.js, GeminiAPI</p>
+                        <div class="project-buttons">
+                            <a href="https://github.com/Satyam-SE19/Prediction_of_Images" class="project-btn">Source Code</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-box">
+                    <img src="images/weather.webp" alt="Weather App">
+                    <div class="portfolio-layer">
+                        <h4>Weather App</h4>
+                        <p>Real-time weather information and forecasting in a lightweight, responsive interface.</p>
+                        <p>Fetches live conditions from a weather API so you can check temperature, conditions, and key details for any searched location.</p>
+                        <p class="tech-stack"><strong>Tech Stack:</strong> HTML, CSS, JavaScript, Weather API</p>
+                        <div class="project-buttons">
+                            <a href="https://satyam-se19.github.io/Weather-App/" class="project-btn">Live Demo</a>
+                            <a href="https://github.com/Satyam-SE19/Weather-App" class="project-btn">Source Code</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-box">
+                    <img src="images/kite-zerodha.png" alt="Zerodha Dashboard">
+                    <div class="portfolio-layer">
+                        <h4>Zerodha Dashboard</h4>
+                        <p>A responsive dashboard for viewing and managing Zerodha trading accounts with real-time data visualization.</p>
+                        <p>Developed a full-stack stock trading simulator inspired by Zerodha, featuring authentication, order execution, portfolio tracking, and interactive financial analytics.</p><br><br>
+                        <p class="tech-stack"><strong>Tech Stack:</strong> React, Node.js, MongoDB, Express.js, bcryptjs, Cors, RestfulAPI, Bootstrap</p>
+                        <div class="project-buttons">
+                            <a href="https://github.com/Satyam-SE19/ZerodhaClone" class="project-btn">Source Code</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-box">
+                    <img src="images/Zoom.png" alt="Zoom Clone">
+                    <div class="portfolio-layer">
+                        <h4>Zoom Clone</h4>
+                        <p>A web-based video conferencing application inspired by Zoom, featuring real-time video streaming and interactive communication tools.</p>
+                        <p>Experienced in building scalable real-time applications using WebRTC, Socket.IO, and JWT, with strong skills in performance optimization and debugging complex streaming issues.</p><br>
+                        <p class="tech-stack"><strong>Tech Stack:</strong>  React, Node, Express, MongoDB, WebRTC, Socket.IO, AWS, STUN Server,
+Context API
+</p>
+                        <div class="project-buttons">
+                            <a href="https://github.com/Satyam-SE19/Zoom-Clone" class="project-btn">Source Code</a>
+                        </div>
+                    </div>
+                </div>
+                
+                
+            </div>
+        </div>
+    </section>
+
+    
+
+    <!-- testimonial design -->
+    <!-- <div class="testimonial-container">
+        <h2 class="heading">Valuable <span>Testimonial</span></h2>
+
+        <div class="testimonial-wrapper">
+            <div class="testimonial-box mySwiper">
+                <div class="testimonial-content swiper-wrapper">
+                    <div class="testimonial-slide swiper-slide">
+                        <img src="images/testimonial1.jpg" alt="">
+                        <h3>Jackson Levi</h3>
+                        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Exercitationem dignissimos aliquid
+                            iure delectus corrupti impedit, beatae aperiam ad iusto nostrum possimus cum pariatur harum
+                            assumenda suscipit a, qui, tempora maxime nulla facere quo ipsum tempore. Atque libero
+                            provident ad aut officia pariatur voluptate quaerat delectus nesciunt, sequi eligendi
+                            aperiam fugit unde nihil, iste similique illum. Dignissimos enim officia consequuntur
+                            dolores.</p>
+                    </div>
+                    <div class="testimonial-slide swiper-slide">
+                        <img src="images/testimonial2.jpg" alt="">
+                        <h3>Flora Ocean</h3>
+                        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Exercitationem dignissimos aliquid
+                            iure delectus corrupti impedit, beatae aperiam ad iusto nostrum possimus cum pariatur harum
+                            assumenda suscipit a, qui, tempora maxime nulla facere quo ipsum tempore. Atque libero
+                            provident ad aut officia pariatur voluptate quaerat delectus nesciunt, sequi eligendi
+                            aperiam fugit unde nihil, iste similique illum. Dignissimos enim officia consequuntur
+                            dolores.</p>
+                    </div>
+                    <div class="testimonial-slide swiper-slide">
+                        <img src="images/testimonial3.jpg" alt="">
+                        <h3>Julian Grayson</h3>
+                        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Exercitationem dignissimos aliquid
+                            iure delectus corrupti impedit, beatae aperiam ad iusto nostrum possimus cum pariatur harum
+                            assumenda suscipit a, qui, tempora maxime nulla facere quo ipsum tempore. Atque libero
+                            provident ad aut officia pariatur voluptate quaerat delectus nesciunt, sequi eligendi
+                            aperiam fugit unde nihil, iste similique illum. Dignissimos enim officia consequuntur
+                            dolores.</p>
+                    </div>
+                </div>
+
+                <div class="swiper-button-next"></div>
+                <div class="swiper-button-prev"></div>
+                <div class="swiper-pagination"></div>
+            </div>
+        </div>
+    </div> -->
+
+    <!--Achievement design-->
+    <section class="achievement section-block" id="achievement">
+        <div class="container">
+            <p class="section-eyebrow section-eyebrow--center">Highlights</p>
+            <h2 class="heading">Achievements &amp; <span>milestones</span></h2>
+            <div class="achievement-container">
+                <div class="achievement-box">
+                    <img src="images\leetcode.png" alt="LeetCode">
+                    <h3>70+ DSA Problems Solved</h3>
+                    <p>Proficient at solving algorithm challenges with efficient data structures and clean code.</p>
+                    <p>on LeetCode | <a href="https://leetcode.com/u/user3813bm/" target="_blank">View Profile</a></p>
+                </div>
+                <div class="achievement-box">
+                    <img src="images/iccsae.png" alt="Research Paper">
+                    <h3>Research Paper Published</h3>
+                    <p>Published research on OS security, showcasing practical system-hardening and vulnerability mitigation.</p>
+                    <p>OS Security (ICCSAE-24) | Oct '24</p>
+                </div>
+                <div class="achievement-box">
+                    <img src="images/HackerRank_logo.png" alt="HackerRank">
+                    <h3>HackerRank Bronze</h3>
+                    <p>Earned bronze rank through problem solving in Python and core programming topics.</p>
+                    <p>2-star Python | <a href="https://www.hackerrank.com/profile/satyamk_singh191" target="_blank">View Profile</a></p>
+                </div>
+                <div class="achievement-box">
+                    <img src="images/ISRO.svg" alt="Isro">
+                    <h3>ISRO Workshop</h3>
+                    <p>Completed 3 Days Workshop at Indian Space Research Organisation, gaining hands-on experience in Robotics, Drone systems and space technology | <a href="https://drive.google.com/file/d/1LLS7p_M3W69KlukVFeuUOtVHfr7QNxZh/view?usp=sharing" target="_blank">View Profile</a></p>
+                    
+                </div>
+                <div class="achievement-box">
+                    <img src="images/Adobe.png" alt="Adobe Certified">
+                    <h3>Adobe Certified</h3>
+                    <p>Successfully passed the Adobe Certified Professional exam, demonstrating expertise in Adobe Creative Suite.</p>
+                    <p>Adobe Certified | <a href="https://drive.google.com/file/d/1X4BM5BWPZ6C9ylQAAdCKu1Q9lRRTaVS2/view?usp=sharing" target="_blank">View Profile</a></p>
+                </div>
+                
+            </div>
+        </div>
+    </section>
+
+    <!-- Certificate Section -->
+    <section class="certificate section-block section-block--surface" id="certificate">
+        <div class="container">
+            <p class="section-eyebrow section-eyebrow--center">Credentials</p>
+            <h2 class="heading">Certificates</h2>
+            <div class="certificate-container">
+                <div class="certificate-box">
+                    <img src="images/HackerRank_logo.png" alt="Complete Software Engineer Intern">
+                    <h4>Software Engineer Intern</h4>
+                    <p>Solved coding problems and worked on SQL queries, focusing on database operations, query optimization, and developing efficient problem-solving skills in software development.</p>
+                    <a href="https://www.hackerrank.com/certificates/0723b18bd25e" target="_blank">View Certificate <i class='bx bx-link-external'></i></a>
+                </div>
+                <div class="certificate-box">
+                    <img src="images/cipher1.webp" alt="MERN Full Stack">
+                    <h4>Full Stack Web Development</h4>
+                    <p>Developed and maintained web applications using modern technologies, implementing responsive UI, backend APIs, authentication, and database integration for scalable solutions.</p>
+                    <a href="https://www.cipherschools.com/certificate/preview?id=687f29137efd6d5090704653" target="_blank">View Certificate <i class='bx bx-link-external'></i></a>
+                </div>
+                <div class="certificate-box">
+                    <img src="images/nptel.png" alt="NPTEL">
+                    <h4>Social Networks (IIT Madras)</h4>
+                    <p>Social Network Analysis studies interconnected graphs like social, web, and road networks to uncover hidden patterns using graph theory advanced.</p>
+                    <p>NPTEL | Apr '25</p>
+                    <a href="https://archive.nptel.ac.in/noc/B2C/candidate_login/candidate_scores.php?courseid=noc25-cs65" target="_blank">View Certificate <i class='bx bx-link-external'></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- education section design -->
+    <section class="education section-block" id="education">
+        <div class="container">
+            <p class="section-eyebrow section-eyebrow--center">Academic</p>
+            <h2 class="heading">Education <span>background</span></h2>
+            <p class="education-lead">My academic path from school to engineering—coursework that built the foundation for software and full-stack development.</p>
+            <div class="education-grid">
+                <article class="education-card">
+                    <span class="education-card__step" aria-hidden="true">01</span>
+                    <span class="education-card__badge">Secondary</span>
+                    <div class="education-card__icon-wrap" aria-hidden="true">
+                        <i class='bx bxs-school'></i>
+                    </div>
+                    <h3 class="education-card__title education-card__title--with-icon">
+                        <i class='bx bxs-school education-card__title-icon' aria-hidden="true"></i>
+                        <span>10th Standard</span>
+                    </h3>
+                    <p class="education-card__institution">Mother teressa Vidyapeeth</p>
+                    <dl class="education-card__meta">
+                        <div class="education-card__row">
+                            <dt><i class='bx bx-layer'></i> Stream</dt>
+                            <dd>Advanced Mathematics</dd>
+                        </div>
+                        <div class="education-card__row">
+                            
+                            <dt><i class='bx bx-calendar'></i> Session</dt>
+                            <dd>2018 – 2020</dd>
+                        </div>
+                        <div class="education-card__row education-card__row--highlight">
+                            <dt><i class='bx bx-trending-up'></i> Result</dt>
+                            <dd><span class="education-card__score">67%</span></dd>
+                        </div>
+                    </dl>
+                    <a class="education-card__link" href="https://drive.google.com/file/d/18iGOy2PJCy2MJIgRb3Kvwng3GUzgLnNY/view?usp=drive_link" target="_blank" rel="noopener">View marksheet <i class='bx bx-link-external'></i></a>
+                </article>
+                <article class="education-card">
+                    <span class="education-card__step" aria-hidden="true">02</span>
+                    <span class="education-card__badge">Higher secondary</span>
+                    <div class="education-card__icon-wrap" aria-hidden="true">
+                        <i class='bx bx-book-reader'></i>
+                    </div>
+                    <h3 class="education-card__title">12th Standard</h3>
+                    <p class="education-card__institution">Nitishwar Mahavidyalaya</p>
+                    <dl class="education-card__meta">
+                        <div class="education-card__row">
+                            <dt><i class='bx bx-layer'></i> Stream</dt>
+                            <dd>Science (PCM)</dd>
+                        </div>
+                        <div class="education-card__row">
+                            <dt><i class='bx bx-calendar'></i> Session</dt>
+                            <dd>2020 – 2022</dd>
+                        </div>
+                        <div class="education-card__row education-card__row--highlight">
+                            <dt><i class='bx bx-trending-up'></i> Result</dt>
+                            <dd><span class="education-card__score">72%</span></dd>
+                        </div>
+                    </dl>
+                    <a class="education-card__link" href="https://drive.google.com/file/d/1x9vrQpW-5fNl5sPQbn0IVDRoFV2QSxus/view?usp=drive_link" target="_blank" rel="noopener">View marksheet <i class='bx bx-link-external'></i></a>
+                </article>
+                <article class="education-card education-card--featured">
+                    <span class="education-card__step" aria-hidden="true">03</span>
+                    <span class="education-card__badge education-card__badge--live">Currently pursuing</span>
+                    <div class="education-card__icon-wrap" aria-hidden="true">
+                        <i class='bx bxs-graduation'></i>
+                    </div>
+                    <h3 class="education-card__title">B.Tech Computer Science</h3>
+                    <p class="education-card__institution">Lovely Professional University</p>
+                    <p class="education-card__pursuit">I am currently pursuing my undergraduate degree full-time</p>
+                    <dl class="education-card__meta">
+                        <div class="education-card__row">
+                            <dt><i class='bx bx-book'></i> Program</dt>
+                            <dd>Bachelor of Technology (CSE)</dd>
+                        </div>
+                        <div class="education-card__row">
+                            <dt><i class='bx bx-calendar-check'></i> Status</dt>
+                            <dd>Ongoing · 2023 – 2027</dd>
+                        </div>
+                        <div class="education-card__row education-card__row--highlight">
+                            <dt><i class='bx bx-trophy'></i> CGPA (current)</dt>
+                            <dd><span class="education-card__score">7.62</span></dd>
+                        </div>
+                    </dl>
+                </article>
+            </div>
+        </div>
+    </section>
+
+
+    
+
+    <!-- contact section design -->
+    <section class="contact section-block section-block--surface" id="contact">
+        <div class="container contact-layout">
+            <div class="contact-intro">
+                <p class="section-eyebrow">Collaborate</p>
+                <h2 class="heading heading--left">Let’s build <span>something solid</span></h2>
+                <p class="contact-lead">Recruiters and hiring managers: share role details, stack, and timeline—I typically reply within one business day.</p>
+                <div class="contact-chips">
+                    <a class="contact-chip" href="mailto:satyamk.singh191@gmail.com"><i class='bx bx-envelope'></i> satyamk.singh191@gmail.com</a>
+                    <a class="contact-chip" href="https://www.linkedin.com/in/satyam-singh-346bbb22b/" target="_blank" rel="noopener"><i class='bx bxl-linkedin'></i> LinkedIn</a>
+                    <a class="contact-chip" href="https://github.com/satyam-SE19" target="_blank" rel="noopener"><i class='bx bxl-github'></i> GitHub</a>
+                </div>
+            </div>
+            <form class="contact-form" action="#" onsubmit="return false;">
+                <div class="input-box">
+                    <label class="sr-only" for="name">Full name</label>
+                    <input type="text" id="name" name="name" placeholder="Full name" autocomplete="name">
+                    <label class="sr-only" for="email">Email</label>
+                    <input type="email" id="email" name="email" placeholder="Work email" autocomplete="email">
+                </div>
+                <div class="input-box">
+                    <label class="sr-only" for="mobile">Mobile</label>
+                    <input type="tel" id="mobile" name="mobile" placeholder="Phone (optional)" autocomplete="tel">
+                    <label class="sr-only" for="subject">Subject</label>
+                    <input type="text" id="subject" name="subject" placeholder="Subject — e.g. Frontend internship">
+                </div>
+                <label class="sr-only" for="message">Message</label>
+                <textarea id="message" name="message" cols="30" rows="6" placeholder="Tell me about the role, team size, and tech stack…"></textarea>
+                <button type="submit" class="btn btn--primary btn--full" onclick="sendMail(); return false;">Send message</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- footer design -->
+    <footer class="footer">
+        <div class="container footer-inner">
+            <div class="footer-text">
+                <p class="footer-brand">Satyam Singh</p>
+                <p class="footer-meta">Full-stack developer · Lovely Professional University</p>
+            </div>
+            <a href="#home" class="footer-top" aria-label="Back to top"><i class='bx bx-up-arrow-alt'></i></a>
+        </div>
+    </footer>
+
+
+    <!-- scroll reveal -->
+    <script src="https://unpkg.com/scrollreveal"></script>
+
+    <!-- swiper js -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.js"></script>
+
+    <!-- custom js -->
+    <script src="js/script.js"></script>
+    <script>
+        const themeToggleBtn = document.getElementById('theme-toggle');
+        const currentTheme = localStorage.getItem('theme');
+        if (currentTheme === 'dark') {
+            document.body.classList.add('dark-theme');
+        }
+        themeToggleBtn?.addEventListener('click', () => {
+            document.body.classList.toggle('dark-theme');
+            const isDark = document.body.classList.contains('dark-theme');
+            localStorage.setItem('theme', isDark ? 'dark' : 'light');
+        });
+    </script>
+</body>
+
+</html>
